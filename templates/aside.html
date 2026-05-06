@@ -1,0 +1,74 @@
+<aside class="left-sidebar bg-sidebar">
+          <div id="sidebar" class="sidebar sidebar-with-footer">
+            <!-- Aplication Brand -->
+            <div class="app-brand">
+              <a href="" title="Sleek Dashboard">
+                <svg
+                  class="brand-icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  preserveAspectRatio="xMidYMid"
+                  width="30"
+                  height="33"
+                  viewBox="0 0 30 33">
+                  <g fill="none" fill-rule="evenodd">
+                    <path class="logo-fill-blue" fill="#7DBCFF" d="M0 4v25l8 4V0zM22 4v25l8 4V0z" />
+                    <path class="logo-fill-white" fill="#FFF" d="M11 4v25l8 4V0z" />
+                  </g>
+                </svg>
+
+                <span class="brand-name text-truncate">CKD-ML</span>
+              </a>
+            </div>
+
+            <!-- begin sidebar scrollbar -->
+            <div class="" data-simplebar style="height: 100%;">
+              <!-- sidebar menu -->
+              <ul class="nav sidebar-inner" id="sidebar-menu">
+                <li class="has-sub active expand">
+                  <a class="sidenav-item-link" href="{{ url_for('index') }}"
+                  aria-expanded="false" aria-controls="dashboard">Dashboard</a> 
+                </li>
+                <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('about') }}"
+                    aria-expanded="false" aria-controls="dashboard">About Project</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('dataset') }}"
+                    aria-expanded="false" aria-controls="dashboard">CKD Dataset</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('distana1') }}"
+                    aria-expanded="false" aria-controls="dashboard">Distribution Analysis 1</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('distana2') }}"
+                    aria-expanded="false" aria-controls="dashboard">Distribution Analysis 2</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('modeval') }}"
+                    aria-expanded="false" aria-controls="dashboard">Model Evaluation</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('compana') }}"
+                    aria-expanded="false" aria-controls="dashboard">Model Comparison</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('confmat') }}"
+                    aria-expanded="false" aria-controls="dashboard">Confusion Matrix</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('roc') }}"
+                    aria-expanded="false" aria-controls="dashboard">ROC Curve Analysis</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('rmse') }}"
+                    aria-expanded="false" aria-controls="dashboard">RMSE Analysis</a>
+                  </li>
+                  <li class="has-sub active expand">
+                    <a class="sidenav-item-link" href="{{ url_for('pred') }}"
+                    aria-expanded="false" aria-controls="dashboard">Prediction</a>
+                  </li>
+                </ul>
+            </div>  
+            
+        </aside>
